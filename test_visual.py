@@ -1,0 +1,10 @@
+from src.visualize import draw_graph
+
+graph = {
+    'A': [('B', 4), ('C', 2)],
+    'B': [('A', 4), ('D', 5)],
+    'C': [('A', 2), ('D', 8)],
+    'D': [('B', 5), ('C', 8)]
+}
+
+draw_graph(graph)
